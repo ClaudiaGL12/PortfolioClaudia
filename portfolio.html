@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PortfolioClaudia</title>
+    <link rel="stylesheet" href="portfolio.css" class="css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Sobre mí</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="biografia">
+            <h1>Claudia Gómez Luna</h1>
+            <p>Edad: 20</p>
+
+            <div class="contenedorImagen" id="flip-container">
+                <div class="flipper">
+                    <img src="fotoClaudia.jpg" alt="foto frontal" class="front">
+                    <img src="fotoPerfil.jpg" alt="foto reverso" class="back">
+                </div>
+            </div>
+
+            <p>Sobre mí tatatattatatat</p>
+        </section>
+
+        <section class="proyectos">
+            <div class="contenedor">
+                <div class="desactivado"><h1>Programación</h1></div>
+                <div class="activado">
+                    <p>Proyectos con HTML, CSS y JavaScript:</p>
+                    <img src="proyecto1.png" alt="Proyecto 1" width="100%">
+                </div>
+            </div>
+
+            <div class="contenedor">
+                <div class="desactivado"><h1>Diseño</h1></div>
+                <div class="activado">
+                    <p>Diseños e ilustraciones:</p>
+                    <img src="diseno1.png" alt="Diseño 1" width="100%">
+                </div>
+            </div>
+
+            <div class="contenedor">
+                <div class="desactivado"><h1>Videojuegos</h1></div>
+                <div class="activado">
+                    <p>Videojuego desarrollado con Unity:</p>
+                    <img src="game1.png" alt="Videojuego" width="100%">
+                </div>
+            </div>
+
+            <div class="contenedor">
+                <div class="desactivado"><h1>Música</h1></div>
+                <div class="activado">
+                    <p>Producción musical y composición:</p>
+                    <img src="music1.jpg" alt="Música" width="100%">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- MODAL (ventana emergente) -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="cerrar">&times;</span>
+            <p id="modal-text"></p>
+        </div>
+    </div>
+    <script src="portfolio.js"></script>
+</body>
+</html>
