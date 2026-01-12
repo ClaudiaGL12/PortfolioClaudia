@@ -2,6 +2,12 @@
     --primary-color: rgb(245, 70, 99);
     --secondary-color: rgb(255, 206, 214);
     --letter-color: black;
+
+    --colorFondo1: #f29bac;
+    --colorFondo2: #f2709e;
+    --colorFondo3: #ab6178;
+    --colorFondo4: #fcfaed;
+
 }
 
 *{
@@ -11,7 +17,11 @@
 }
 
 body{
-    background-color:  var(--secondary-color);
+    /* background-color:  var(--secondary-color); */
+    background-image: url(images/patronFondo.png);
+    background-repeat: repeat;
+    background-position: center;
+    background-size: 100px;
     height: 1000px;
 }
 
